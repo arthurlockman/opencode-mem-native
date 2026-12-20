@@ -1,0 +1,16 @@
+{
+  "name": "opencode-mem-explorer",
+  "version": "1.0.0",
+  "description": "OpenCode Desktop GUI plugin that brings the opencode-mem web UI into a native side panel.",
+  "license": "MIT",
+  "exports": {
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "gui",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/run-tests.js"
+  }
+}

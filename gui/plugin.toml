@@ -1,0 +1,8 @@
+id = "opencode-mem-explorer"
+name = "Memory Explorer"
+version = "1.0.0"
+contract = "1.22"
+description = "Browse and manage opencode-mem memories, profile, skills, vault, stats, and model settings."
+entry = "init.js"
+capabilities = ["network"]
+license = "MIT"
